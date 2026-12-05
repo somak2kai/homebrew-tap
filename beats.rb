@@ -5,23 +5,23 @@
 class Beats < Formula
   desc "Structural clustering and code intelligence for Go repositories."
   homepage "https://github.com/somak2kai/beats"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT"
 
   depends_on "somak2kai/tap/jbeats"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/somak2kai/beats/releases/download/v1.0.1/beats_1.0.1_darwin_amd64.tar.gz"
-      sha256 "426d427f4c47c65c010475564a7eeb3110fc66fd19a5e99e15bac2d6b6dd1595"
+      url "https://github.com/somak2kai/beats/releases/download/v1.0.2/beats_1.0.2_darwin_amd64.tar.gz"
+      sha256 "64fdbfa8fb74695fd3c94cf53520773a4e1f518dbe86e6ec85c402bec5880fd0"
 
       define_method(:install) do
         bin.install "beats"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/somak2kai/beats/releases/download/v1.0.1/beats_1.0.1_darwin_arm64.tar.gz"
-      sha256 "f6482132df241cf7cd28a00dbe0c1b17f7f553f76a3a53c8eb9a1c7381bfb4ae"
+      url "https://github.com/somak2kai/beats/releases/download/v1.0.2/beats_1.0.2_darwin_arm64.tar.gz"
+      sha256 "c7cdd48ea5003560caea9c5ceb9288fc47dd269ecdacff284d8eb7a1aff04226"
 
       define_method(:install) do
         bin.install "beats"
@@ -31,15 +31,15 @@ class Beats < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/somak2kai/beats/releases/download/v1.0.1/beats_1.0.1_linux_amd64.tar.gz"
-      sha256 "1a7985ad1d162ba5dfdad8b22f951a3a20c7b4e233d7a2611fbde101fe3cdaf9"
+      url "https://github.com/somak2kai/beats/releases/download/v1.0.2/beats_1.0.2_linux_amd64.tar.gz"
+      sha256 "52b6caf9d1038372fff11909ecd1dd60a9d3e0860037ff7b01919db0b11050e0"
       define_method(:install) do
         bin.install "beats"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/somak2kai/beats/releases/download/v1.0.1/beats_1.0.1_linux_arm64.tar.gz"
-      sha256 "0c7701f0f9e20e13aaae3d3554a44ca6e65887909f871d4feb3b19f2bd53ae5b"
+      url "https://github.com/somak2kai/beats/releases/download/v1.0.2/beats_1.0.2_linux_arm64.tar.gz"
+      sha256 "efe5671e38c8265022670304d17cc8e37d4505e130afeffb70ffc32021656a0f"
       define_method(:install) do
         bin.install "beats"
       end
